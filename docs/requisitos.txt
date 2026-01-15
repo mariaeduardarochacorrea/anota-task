@@ -1,0 +1,33 @@
+sistema anota task -> simples
+
+1. tela principal: ter opções baseadas nas tasks (tarefas)
+funcional 
+sistema precisa permitir add novas tasks
+"         "       "      listar todas as tasks 
+"         "       "      atualizar as tasks 
+"         "       "      deletar as tasks 
+
+mostar quantidade de tarefas (tasks) pendentes e concluídas 
+
+campos de preenchimento 
+
+titulo da task - Estudos espanhol 
+descrição - preciso estudar verbos por 30 minutos 
+prioridade - baixa, média ou alta 
+status - pendente, em andamento ou concluida 
+dt_criacao - quando a task foi criada 
+dt_conclusao - quando a tasf foi finalizada
+
+------------------------------------------------------
+         ANOTA TASK - GERENCIADOR DE TAREFAS 
+------------------------------------------------------
+opções
+
+1 - Adicionar task
+2 - Listar tasks
+3 - atualizar tasks
+4 - Excluir tasks 
+5 - Relatório (se a task está pendente ou em andamento)
+6 - Sair 
+--------------------------------------------------------
+Escolha uma opção 
